@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Combinational logic to add two two-bit numbers and a carry in signal to one two-bit number and a carry out signal.
 
 ## How to test
 
-Explain how to use your project
+A0 and A1 make up the first number, B0 and B1 make up the second, and Cin is the carry in signal. Set them accordingly and get the sum in S0 and S1 and the carry out in Cout.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+N/A
